@@ -117,6 +117,10 @@ section[id] {
   margin: 0;
 }
 
+.links .cv-link {
+  font-weight: 600;
+}
+
 .portrait {
   width: 130px;
   height: 130px;
